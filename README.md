@@ -1,1 +1,1 @@
-hello It is my README file
+I would like to pass the PL300
